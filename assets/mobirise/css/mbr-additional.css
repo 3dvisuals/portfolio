@@ -7893,19 +7893,6 @@ section.lazy-placeholder:after {
   text-align: left;
   color: #c1c1c1;
 }
-.cid-vvtGBMTtMW {
-  background: #1b1e23;
-  padding-top: 0px;
-  padding-bottom: 15px;
-}
-.cid-vvtGBMTtMW .video-block {
-  margin: auto;
-}
-@media (max-width: 768px) {
-  .cid-vvtGBMTtMW .video-block {
-    width: 100% !important;
-  }
-}
 .cid-vgpHpy10RV {
   padding-top: 15px;
   padding-bottom: 45px;
