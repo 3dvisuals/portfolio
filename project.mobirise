@@ -1,7 +1,7 @@
 {
   "settings": {
     "name": "Mobirise_3DRD",
-    "currentPage": "index.html",
+    "currentPage": "vrdevelopment.html",
     "theme": {
       "name": "mobirise4",
       "title": "Mobirise 4",
@@ -11026,29 +11026,29 @@
             "gallery": [
               {
                 "tags": "Awesome",
-                "videoPreview": "@PROJECT_PATH@/assets/images/mobirise20261030-2223142026-10-1-22-25-24.jpg",
+                "videoPreview": "@PROJECT_PATH@/assets/images/mobirise20261113-1343162026-11-0-13-49-23.jpg",
                 "playVideo": true,
-                "videoUrl": "https://youtu.be/lT8nwBTF9yU?si=2BP0HcnNZjOH8Y6v",
+                "videoUrl": "https://youtu.be/bZNutveC71E",
                 "image": "@PROJECT_PATH@/assets/images/0-2000x1125.jpg",
                 "thumb": "@PROJECT_PATH@/assets/images/0-2000x1125-800x450.jpg",
                 "alt": "",
                 "title": "",
                 "customStyle1": "display-7",
                 "caption": "Paris Airshow 2023",
-                "active": false
+                "active": true
               },
               {
                 "tags": "Awesome",
-                "videoPreview": "@PROJECT_PATH@/assets/images/mobirise20261030-2223142026-10-1-22-25-53.jpg",
+                "videoPreview": "@PROJECT_PATH@/assets/images/mobirise20261113-1343162026-11-0-13-47-18.jpg",
                 "playVideo": true,
-                "videoUrl": "https://youtu.be/XVTsNhUdz3E",
+                "videoUrl": "https://www.youtube.com/watch?v=SYQwoI-P1JA",
                 "image": "@PROJECT_PATH@/assets/images/1a-1920x1080.jpg",
                 "thumb": "@PROJECT_PATH@/assets/images/1a-1920x1080-800x450.jpg",
                 "alt": "",
                 "title": "",
                 "customStyle1": "display-7",
                 "caption": "Paris Airshow 2023",
-                "active": true
+                "active": false
               }
             ]
           }
